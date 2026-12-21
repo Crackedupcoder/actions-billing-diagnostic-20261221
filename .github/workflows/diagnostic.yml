@@ -1,0 +1,12 @@
+name: Public Actions diagnostic
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Public GitHub-hosted runner started successfully."
